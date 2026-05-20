@@ -21,6 +21,10 @@
 
     </script>
 
+    </body>
+    </html>
+    
+
 tap 2
 
 <!DOCTYPE html>
@@ -60,7 +64,3 @@ tap 2
 
 </body>
 </html>
-
-
-</body>
-</html> 
